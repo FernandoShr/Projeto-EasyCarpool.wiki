@@ -1,6 +1,6 @@
 # Aplicativo EasyCarpool
 <p align="center">
-<img src="https://github.com/FernandoShr/Projeto-EasyCarpool/blob/main/logo.webp" alt="drawing" width="15%"/>
+<img src="https://github.com/FernandoShr/Projeto-EasyCarpool/blob/main/logo.webp" alt="drawing" width="25%"/>
 </p>
 
 Lorem Ipsum
