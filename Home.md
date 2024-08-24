@@ -1,5 +1,5 @@
 ![](https://github.com/FernandoShr/Projeto-EasyCarpool/blob/main/logo.webp)
-<img src="https://github.com/FernandoShr/Projeto-EasyCarpool/blob/main/logo.webp" alt="drawing" width="50%"/>
+<img src="https://github.com/FernandoShr/Projeto-EasyCarpool/blob/main/logo.webp" alt="drawing" width="50%" align="center"/>
 
 # Aplicativo EasyCarpool
 Lorem Ipsum
