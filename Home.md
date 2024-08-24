@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/FernandoShr/Projeto-EasyCarpool/blob/main/logo.webp" alt="drawing" width="50%"/>
+<img src="https://github.com/FernandoShr/Projeto-EasyCarpool/blob/main/logo.webp" alt="drawing" width="25%"/>
 </p>
 
 # Aplicativo EasyCarpool
