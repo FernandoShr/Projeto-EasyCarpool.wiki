@@ -1,8 +1,8 @@
-## [EasyCarpool](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki)
+### [:handshake: EasyCarpool :blue_car:](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki)
 
 ### Diagramas
-- [Classes](https://github.com/RafaelGMMachado/ModelagemDeSoftware/wiki/Diagrama-de-Classes)
-- [Sequencia](https://github.com/RafaelGMMachado/ModelagemDeSoftware/wiki/Diagrama-de-Sequencia)
-- [Estados](https://github.com/RafaelGMMachado/ModelagemDeSoftware/wiki/Diagrama-de-Estados)
-- [Atividades](https://github.com/RafaelGMMachado/ModelagemDeSoftware/wiki/Diagramas-de-Atividade)
-- [Componentes e Implantação](https://github.com/RafaelGMMachado/ModelagemDeSoftware/wiki/Diagramas-de-Comp-Impl)
+- [Iniciação](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Inicia%C3%A7%C3%A3o)
+- [Planejamento](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Planejamento)
+- [Execução](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Execu%C3%A7%C3%A3o)
+- [Monitoramento](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Monitoramento)
+- [Encerramentos](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Encerramentos)
