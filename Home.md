@@ -4,7 +4,7 @@
 
 # Aplicativo EasyCarpool
 
-Lorem Ipsum
+Um aplicativo de caronas, com o objetivo de facilitar a locomoção diária para locais comuns, principalmente entre o trabalho e faculdade.
 
 # Autores
 - Andrias Matheus | 22.221.030-4
