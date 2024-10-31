@@ -4,7 +4,7 @@
 
 # Aplicativo EasyCarpool
 
-Um aplicativo de caronas com o objetivo de facilitar a locomoção diária de universitários, principalmente entre o trabalho e a faculdade.
+O aplicativo EasyCarpool tem como objetivo facilitar a locomoção diária de universitários, principalmente entre o trabalho e a faculdade, fornecendo uma plataforma de comunicação entre o alunos interessados em fornecer ou usufruir de caronas.
 
 # Autores
 - Andrias Matheus | 22.221.030-4
