@@ -2,7 +2,7 @@
 <img src="https://github.com/FernandoShr/Projeto-EasyCarpool/blob/main/Misc/logo.webp" alt="drawing" width="25%"/>
 </p>
 
-# Aplicativo EasyCarpool
+# Objetivo
 
 O aplicativo EasyCarpool tem como objetivo facilitar a locomoção diária de universitários, principalmente entre o trabalho e a faculdade, fornecendo uma plataforma de comunicação entre o alunos interessados em fornecer ou usufruir de caronas.
 
