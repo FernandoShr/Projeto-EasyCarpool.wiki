@@ -7,4 +7,4 @@
 - [Planejamento](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Planejamento)
 - [Execução](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Execu%C3%A7%C3%A3o)
 - [Monitoramento](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Monitoramento)
-- [Encerramentos](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Encerramentos)
+- [Modelo Canva](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Encerramentos)
