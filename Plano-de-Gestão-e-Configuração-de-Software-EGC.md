@@ -12,29 +12,12 @@ Os principais stakeholders envolvidos são:
 
 |   |   |
 |---|---|
-| Modelo de features  | Especificação das funcionalidades e características que um sistema ou
-serviço deve oferecer.  |
-| Modelo BPMN Negócio  | Diagrama de processos de negócios usando a notação BPMN
-(Business Process Model and Notation) para representar fluxos de
-trabalho e interações  |
-| Plano de Projeto  | Documento para detalhamento dos requisitos do escopo do projeto.  |
-| Especificação de
-Requisitos de Domínio  | Documento que identifica as features do projeto e classifica-as como
-núcleo , opcional ou alternativo.  |
-| Serviços candidatos
-(camada)  | Potenciais serviços identificados para integrar ou desenvolver em uma
-arquitetura de sistemas.  |
-| Contratos de serviços  | Acordos formais que definem os requisitos, responsabilidades e
-expectativas entre provedores e consumidores de serviços.
-  |
-| Estratégias de testes de
-serviços  | Abordagens e métodos para verificar se os serviços atendem aos
-requisitos e funcionam corretamente, incluindo testes de
-funcionalidade, desempenho e segurança.
-  |
-| Serviços (APIs)  | Interfaces de Programação de Aplicações (APIs) que permitem a
-comunicação e integração entre diferentes sistemas e serviços  |
-| Plano de
-monitoramento de
-serviços  | Estratégia para observar, medir e gerenciar o desempenho e a saúde
-dos serviços, assegurando sua operação contínua e eficiente.  |
+| Modelo de features  | Especificação das funcionalidades e características que um sistema ou serviço deve oferecer.  |
+| Modelo BPMN Negócio  | Diagrama de processos de negócios usando a notação BPMN (Business Process Model and Notation) para representar fluxos de trabalho e interações  |
+| Plano de Projeto  | Documento para detalhamento dos requisitos do escopo do projeto. |
+| Especificação de Requisitos de Domínio  | Documento que identifica as features do projeto e classifica-as como núcleo , opcional ou alternativo.  |
+| Serviços candidatos (camada)  | Potenciais serviços identificados para integrar ou desenvolver em uma arquitetura de sistemas.  |
+| Contratos de serviços  | Acordos formais que definem os requisitos, responsabilidades e expectativas entre provedores e consumidores de serviços.|
+| Estratégias de testes de serviços  | Abordagens e métodos para verificar se os serviços atendem aos requisitos e funcionam corretamente, incluindo testes de funcionalidade, desempenho e segurança.|
+| Serviços (APIs)  | Interfaces de Programação de Aplicações (APIs) que permitem a comunicação e integração entre diferentes sistemas e serviços  |
+| Plano de monitoramento de serviços  | Estratégia para observar, medir e gerenciar o desempenho e a saúde dos serviços, assegurando sua operação contínua e eficiente. |
