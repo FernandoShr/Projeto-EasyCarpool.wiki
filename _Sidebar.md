@@ -8,3 +8,4 @@
 - [Execução](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Execu%C3%A7%C3%A3o)
 - [Monitoramento](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Monitoramento)
 - [Modelo Canva](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Modelo-Canva)
+- [Plano de Gestão de Configuração] (https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Plano-de-Gest%C3%A3o-e-Configura%C3%A7%C3%A3o-de-Software-EGC)
