@@ -10,7 +10,7 @@ Os principais stakeholders envolvidos são:
 
 ## 2.1 Itens de Configuração
 
-|   |   |
+| Item  | Descrição  |
 |---|---|
 | Modelo de features  | Especificação das funcionalidades e características que um sistema ou serviço deve oferecer.  |
 | Modelo BPMN Negócio  | Diagrama de processos de negócios usando a notação BPMN (Business Process Model and Notation) para representar fluxos de trabalho e interações  |
