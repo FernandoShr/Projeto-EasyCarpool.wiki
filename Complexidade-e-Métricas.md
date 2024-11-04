@@ -16,3 +16,9 @@
 | UC 10: Realizar login | 5 | 1 | 1 | 1 | 8 | 1 | 8 | 20 | 4,44 |
 | UC 11: Avaliar passageiro | 5 | 1 | 1 | 2 | 9 | 1 | 9 | 20 | 5,00 |
 | UC 12: Avaliar motorista | 5 | 1 | 1 | 2 | 9 | 1 | 9 | 20 | 5,00 |
+
+**Esforço:** 1277,78 horas
+
+**Custo:** R$ 102.222,22
+
+**Prazo:** 40 dias
