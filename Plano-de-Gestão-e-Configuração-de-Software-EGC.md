@@ -21,3 +21,16 @@ Os principais stakeholders envolvidos são:
 | Estratégias de testes de serviços  | Abordagens e métodos para verificar se os serviços atendem aos requisitos e funcionam corretamente, incluindo testes de funcionalidade, desempenho e segurança.|
 | Serviços (APIs)  | Interfaces de Programação de Aplicações (APIs) que permitem a comunicação e integração entre diferentes sistemas e serviços  |
 | Plano de monitoramento de serviços  | Estratégia para observar, medir e gerenciar o desempenho e a saúde dos serviços, assegurando sua operação contínua e eficiente. |
+
+## 2.2 Identificação dos Itens de Configuração
+
+| Acrônimos | Significado |
+| MF | Modelo de Features |
+| BPMN | Modelo e Notação de Processos de Negócio |
+| PP | Plano de Projeto |
+| ERD | Especificação de Requisitos de Domínio |
+| SC | Serviços Candidatos |
+| CS | Contratos de Serviços |
+| ETS | Estratégia de Testes de Serviços |
+| SAPIs | Serviços de APIs |
+| PMS | Plano de Monitoramento de Serviços |
