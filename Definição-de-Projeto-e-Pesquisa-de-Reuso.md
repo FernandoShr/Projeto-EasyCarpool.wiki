@@ -10,6 +10,7 @@ fornecer ideias sobre como otimizar rotas e encontros.
 • Uber: Conecta passageiros a motoristas para viagens de curta e longa distância. Serve 
 como referência para funcionalidades de rastreamento de veículos, e sistemas de 
 avaliação e pagamento. Pode fornecer insights sobre gestão de fluxos de usuários.  
+
 Reuso de Componentes 
 
 • Google Maps: Uso das APIs de serviços de mapas, cálculos de rotas e visualização de 
