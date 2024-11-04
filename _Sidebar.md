@@ -13,3 +13,4 @@
 - [Escopo do Projeto](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Escopo-do-Projeto)
 - [Complexidade e Métricas](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Complexidade-e-M%C3%A9tricas)
 - [Riscos](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Riscos)
+- [Cronograma e Kanban](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Cronograma-e-Kanban)
