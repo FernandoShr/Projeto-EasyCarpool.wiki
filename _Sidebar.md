@@ -4,9 +4,9 @@
 ***
 ## Engenharia de Software - Easycarpool
 - [Especificação de Requisitos de Domínio (ERD)](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Especifica%C3%A7%C3%A3o-de-Requisitos-de-Dom%C3%ADnio)
-- [Planejamento](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Planejamento)
-- [Execução](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Execu%C3%A7%C3%A3o)
-- [Monitoramento](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Monitoramento)
+- [Fase de Análise](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Planejamento)
+- [Fase de Desgin](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Execu%C3%A7%C3%A3o)
+- [Fase de Modelagem](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Monitoramento)
 ## Gestão de Projeto - Easycarpool
 - [Modelo Canva](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Modelo-Canva)
 - [Plano de Gestão de Configuração](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Plano-de-Gest%C3%A3o-e-Configura%C3%A7%C3%A3o-de-Software-EGC)
