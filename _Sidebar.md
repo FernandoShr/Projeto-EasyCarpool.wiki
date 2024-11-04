@@ -11,4 +11,4 @@
 - [Modelo Canva](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Modelo-Canva)
 - [Plano de Gestão de Configuração](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Plano-de-Gest%C3%A3o-e-Configura%C3%A7%C3%A3o-de-Software-EGC)
 - [Escopo do Projeto](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Escopo-do-Projeto)
-- [Complexidade e Métricas]()
+- [Complexidade e Métricas](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Complexidade-e-M%C3%A9tricas)
