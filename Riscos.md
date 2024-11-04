@@ -27,11 +27,14 @@
 
 # 3 Ações de Mitigação 
 
-| Id | Risco | Plano de Mitigação |
-|---|---|---|
+| Id Risco | Plano de Mitigação |
+|---|---|
 | RISCO01 | **Probabilidade:** Realizar pesquisas de serviços e seus valores ao longo dos anos para decidir a que teve menos oscilação. **Impacto:** Ter outros fornecedores deste serviço |
-RISCO02 Probabilidade: Realizar uma pesquisa prévia com as principais
-universidades para levantar quais possuem de fato interesse em nosso
-software
-Impacto: Aumentar a divulgação da empresa para aumentar a chance de
-adesões
+| RISCO02 | **Probabilidade:** Realizar uma pesquisa prévia com as principais universidades para levantar quais possuem de fato interesse em nosso software **Impacto:** Aumentar a divulgação da empresa para aumentar a chance de adesões |
+| RISCO03 | **Probabilidade:** Pesquisar previamente como adesão com esses serviços é feita **Impacto:** Possuir outras opções de fornecedores deste serviço necessário |
+| RISCO04 | **Probabilidade:** Aplicar mecanismos de backup e manter versionamento pelo github **Impacto:** Mapear os momentos de atualização 
+| RISCO05 | **Probabilidade:** Manter um ambiente de boa convivência, e aderir políticas em prol do funcionário **Impacto:** Ter registrado as tarefas de cada funcionário e assim seu status mais atualizado. |
+| RISCO06 | **Probabilidade:** Desenvolver o software de forma contínua e eficiente, afim de ficar adiantado do surgimento de qualquer concorrente **Impacto:** Oferecer preço e qualidade superior |
+| RISCO07 | **Probabilidade:** Consultar uma equipe de advogados **Impacto:** Manter os módulos do software independentes de modo que alterações não sejam tão radicais |
+| RISCO08 | **Probabilidade:** Avaliar semanalmente os custos atuais, realizar planos para evitar retrabalho **Impacto:** Realizar cortes de recursos no projeto |
+| RISCO09 | **Probabilidade:** Realizar uma análise completa da nossa arquitetura com a do serviço terceiro. **Impacto:** Ter outras opções de serviços |
