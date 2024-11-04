@@ -25,7 +25,7 @@
 | RISC | O08 | BAIXA | ALTO | MÉDIA |
 | RISC | O09 | BAIXA | MÉDIA | BAIXA |
 
-# Ações de Mitigação 
+# 3 Ações de Mitigação 
 
 | Id | Risco | Plano de Mitigação |
 |---|---|---|
