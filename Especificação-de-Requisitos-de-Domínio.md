@@ -22,3 +22,6 @@ núcleo, opcionais ou alternativas.
 # 3 Análise de Requisitos de Domínio
 ## 3.1 Casos de Uso
 ![](https://github.com/FernandoShr/Projeto-EasyCarpool/blob/main/Misc/EasyCarpool_UCD_v1.0.0-LPS.png)
+
+## 3.2 Modelo de Features
+![](https://github.com/FernandoShr/Projeto-EasyCarpool/blob/main/Misc/ModeloFeatures.png)
