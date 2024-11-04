@@ -3,7 +3,7 @@
 
 ***
 ## Engenharia de Software - Easycarpool
-- [Especificação de Requisitos de Domínio (ERD)](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Inicia%C3%A7%C3%A3o)
+- [Especificação de Requisitos de Domínio (ERD)](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Especifica%C3%A7%C3%A3o-de-Requisitos-de-Dom%C3%ADnio)
 - [Planejamento](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Planejamento)
 - [Execução](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Execu%C3%A7%C3%A3o)
 - [Monitoramento](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Monitoramento)
