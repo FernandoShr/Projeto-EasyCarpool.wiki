@@ -58,13 +58,17 @@ histórico de cada versão utilizando tags, seguindo um sistema de releases, sen
 cada release o tempo entre as entregas solicitadas pela professora.
 A nomenclatura de versão do projeto seguirá o seguinte formato:
 EasyCarpool_Acrônimo_VX.Y.Z. 
+
 **Onde:**
+
 **X:** Será alterado apenas quando houver uma mudança significativa na proposta original do
 projeto. Mudanças que impactam o escopo geral, o objetivo principal ou a estrutura
 fundamental do projeto.
+
 **Y:** Será incrementado a cada entrega solicitada pela professora. Cada nova versão submetida
 após uma revisão ou nova fase do trabalho deverá aumentar o número Y. Isso reflete o
 progresso do projeto em etapas solicitadas e entregues formalmente.
+
 **Z:** Será alterado para refletir pequenas mudanças ou correções realizadas entre os períodos de
 entregas. Essas modificações podem incluir correções de texto, melhorias menores ou ajustes
 que não resultam em uma nova entrega formal.
