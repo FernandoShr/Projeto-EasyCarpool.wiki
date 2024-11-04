@@ -25,6 +25,7 @@ Os principais stakeholders envolvidos são:
 ## 2.2 Identificação dos Itens de Configuração
 
 | Acrônimos | Significado |
+|---|---|
 | MF | Modelo de Features |
 | BPMN | Modelo e Notação de Processos de Negócio |
 | PP | Plano de Projeto |
