@@ -38,3 +38,10 @@
 | RISCO07 | **Probabilidade:** Consultar uma equipe de advogados **Impacto:** Manter os módulos do software independentes de modo que alterações não sejam tão radicais |
 | RISCO08 | **Probabilidade:** Avaliar semanalmente os custos atuais, realizar planos para evitar retrabalho **Impacto:** Realizar cortes de recursos no projeto |
 | RISCO09 | **Probabilidade:** Realizar uma análise completa da nossa arquitetura com a do serviço terceiro. **Impacto:** Ter outras opções de serviços |
+
+# 4 Ações de Contingência
+| Id Risco | Plano de Contingência |
+|---|---|
+| RISCO06 | Discutir funcionalidades novas e atrativas |
+| RISCO07 | Mobilizar equipe para priorizar mudanças |
+
