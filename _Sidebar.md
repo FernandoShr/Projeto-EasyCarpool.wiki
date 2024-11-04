@@ -4,7 +4,7 @@
 ***
 ## Engenharia de Software - Easycarpool
 - [Definição de Projeto e Pesquisa de Reuso](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Defini%C3%A7%C3%A3o-de-Projeto-e-Pesquisa-de-Reuso)
-- [Fase de Análise](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Planejamento)
+- [Requisitos de Domínio LPS](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Planejamento)
 - [Fase de Desgin](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Execu%C3%A7%C3%A3o)
 - [Fase de Modelagem](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Monitoramento)
 ## Gestão de Projeto - Easycarpool
