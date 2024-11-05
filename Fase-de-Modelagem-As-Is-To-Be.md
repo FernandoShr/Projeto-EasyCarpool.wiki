@@ -110,11 +110,15 @@
 **Dados de entrada:** Origem e destino.
 
 **Detalhamento do passo a passo da tarefa:** O sistema registra as informações de entrada.
-Dados de Saída: Status do registro.
-Nome da Tarefa Criar chat
-Dados de entrada Informações do motorista e passageiros da carona
-correspondente
-Detalhamento do passo a
-passo da tarefa:
-O sistema gera o chat e devolve o status da criação do chat.
-Dados de Saída: Status da criação do chat.
+
+**Dados de Saída:** Status do registro.
+
+***
+
+**Nome da Tarefa:** Criar chat
+
+**Dados de entrada:** Informações do motorista e passageiros da carona correspondente
+
+**Detalhamento do passo a passo da tarefa:** O sistema gera o chat e devolve o status da criação do chat.
+
+**Dados de Saída:** Status da criação do chat.
