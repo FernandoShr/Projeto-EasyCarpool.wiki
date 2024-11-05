@@ -1,3 +1,4 @@
+# 1 Requisitos de Domínio 
 | ID | Descrição do Requisitos | Tipo Feature |
 |---|---|---|
 | RD01 | O sistema deve permitir agendar caronas | Obrigatório |
@@ -13,3 +14,9 @@
 | RD11 | O sistema deve ser capaz de informar a rota para o destino | Opcional |
 | RD12 | O sistema deve permitir a consulta de caronas disponíveis | Obrigatório |
 | RD13 | O sistema deve possibilitar a opção de pesquisa por trajeto ou destino ou ambos | Alternativo |
+
+# 2 Casos de Uso
+![](https://github.com/FernandoShr/Projeto-EasyCarpool/blob/main/Misc/EasyCarpool_UCD_v1.0.0-UC.png)
+
+# 3 Modelo de Features
+![](https://github.com/FernandoShr/Projeto-EasyCarpool/blob/main/Misc/ModeloFeatures.png)
