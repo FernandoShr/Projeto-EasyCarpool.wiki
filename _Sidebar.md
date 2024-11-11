@@ -2,7 +2,6 @@
 - [Home](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki)
 
 ## Documentos
-***
 ### Iniciação do Projeto
 - [Modelo Canva](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Modelo-Canva)
 - [Definição de Projeto e Pesquisa de Reuso](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Defini%C3%A7%C3%A3o-de-Projeto-e-Pesquisa-de-Reuso)
