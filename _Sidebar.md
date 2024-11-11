@@ -22,7 +22,7 @@
 - [Fase de Análise (A finalizar)]()
 - [Fase de Design (A finalizar)]()
 - [Requisitos Não Funcionais](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Requisitos-N%C3%A3o-Funcionais)
-- [Fase Construção e Gerenciamento]()
+- [Fase Construção e Gerenciamento (A finalizar)]()
 
 ### Fase de Monitoramento
 
