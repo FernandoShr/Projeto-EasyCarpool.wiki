@@ -22,7 +22,6 @@
 - [Fase de Modelagem](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Fase-de-Modelagem-As-Is-To-Be)
 - [Fase de Análise (A finalizar)](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Fase-de-Modelagem-As-Is-To-Be)
 - [Fase de Design (A finalizar)](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Fase-de-Modelagem-As-Is-To-Be)
-
-***
-
 - [Requisitos Não Funcionais](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Requisitos-N%C3%A3o-Funcionais)
+
+
