@@ -1,7 +1,6 @@
 # :blue_car: Easycarpool :blue_car:
 - [Home](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki)
-***
-***
+
 ## Documentos
 ### Iniciação do Projeto
 - [Modelo Canva](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Modelo-Canva)
