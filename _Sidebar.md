@@ -15,7 +15,7 @@
 
 
 ### Engenharia de Software Orientada a Serviço
-- [📝 Fase de Modelagem](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Fase-de-Modelagem-As-Is-To-Be)
+- [📝 Fase de Modelagem](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Fase-de-Modelagem)
 - [🖊️ Fase de Análise](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Fase-de-Analise)
 - [✍️ Fase de Design](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Fase-de-Design)
 - [🏗️ Fase Construção e Gerenciamento](https://github.com/FernandoShr/Projeto-EasyCarpool/wiki/Fase-de-Gerenciamento)
